@@ -1,0 +1,12 @@
+[package]
+name = "scanner"
+description = "File system scanning and tree storage for dCleaner. No Tauri dependency."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+rayon = "1.12"
+thiserror = "2"
+trash = "5.4"
